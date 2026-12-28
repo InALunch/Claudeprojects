@@ -11,7 +11,7 @@ One continuous shot of a cutaway house at night. Somebody has left the kitchen t
 On "Was it all for show?" the camera pulls back. There are houses all along the horizon, and everyone is floating in a bathtub holding a pencil. The outro is the climb in reverse: the resident dives down through every flooded room, past 95, 60, 30 and 10%, to the kitchen tap. The film cuts while they are still turning it. After the cut there is one drip.
 
 - **Lyrics** are fridge-magnet letters. They float on the water, so the waterline is always where you're reading.
-- **The thing in the water** starts in a glass bowl and grows. It is never angry.
+- **The thing in the water** starts in a glass bowl and grows. Mostly it just seems interested in you.
 - **Jargon is drawn literally.** The training run is a train. FLOPs are flip-flops. Transformers go all the way up, to a turtle. The orthogonality blues are sung sitting on the wall. Gato is a cat. The Lisp `cdr`s fall off their cons cells. The loom weaves the ending before it happens, and then its tokens get masked.
 - **The song** runs at its original speed. After the dive you hear it through water.
 

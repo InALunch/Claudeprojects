@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset="utf-8"><title>waterline</title>
+<style>@font-face{font-family:Bagel;src:url(fonts/bagel.woff2)}@font-face{font-family:Gochi;src:url(fonts/gochi.woff2)}@font-face{font-family:LongCang;src:url(fonts/longcang.woff2)}
+body{margin:0;background:#111}canvas{width:100vw;max-height:94vh;object-fit:contain;display:block}input{width:98vw}</style>
+<canvas id="c"></canvas><input id="s" type="range" step="0.04">
+<script src="src/engine.js"></script><script src="src/cast.js"></script><script src="src/rooms.js"></script><script src="src/data.js"></script><script src="src/story.js"></script>
+<script>if(location.hash!=='#render')ready.then(()=>{const s=document.getElementById('s');[s.min,s.max]=RANGE;s.value=4;render(4);s.oninput=()=>render(+s.value)})</script>
